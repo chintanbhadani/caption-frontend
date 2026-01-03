@@ -6,8 +6,13 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "nodemon ./index.js",
+    "start": "node index.js",
+    "build": "babel src -d dist",
     "db:create": "sequelize-cli db:create",
-    "migrate:up": "sequelize-cli db:migrate"
+    "migrate:up": "sequelize-cli db:migrate",
+    "migrate:down": "sequelize-cli db:migrate:undo",
+    "seed:up": "sequelize-cli db:seed:all",
+    "seed:down": "sequelize-cli db:seed:undo"
   },
   "author": "",
   "license": "ISC",

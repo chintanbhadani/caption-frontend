@@ -35,7 +35,7 @@ export const uploadImage = function (req, res, next) {
 
             const file = req.file;
 
-            console.log(" file upload :: ", file);
+            // console.log(" file upload :: ", file);
 
 
             if (!file) {

@@ -164,3 +164,21 @@ error: Dec-17-2025 18:11:28: 	Server start
 error: Dec-17-2025 18:11:44: 	Server start
 error: Dec-17-2025 18:14:17: 	Server start
 error: Dec-17-2025 18:14:21: 	Server start
+error: Jan-01-2026 21:15:39: 	Error in server start SequelizeConnectionError: database "creator_flow_db" does not exist
+error: Jan-01-2026 21:17:38: 	Server start
+error: Jan-01-2026 21:19:18: 	Server start
+error: Jan-01-2026 21:27:57: 	❌ OpenRouter Error: Cannot destructure property 'prompt' of 'req.body' as it is undefined.
+error: Jan-01-2026 21:29:10: 	❌ OpenRouter Error: User not found.
+error: Jan-01-2026 21:33:48: 	❌ OpenRouter Error: User not found.
+error: Jan-01-2026 21:33:59: 	Server start
+error: Jan-01-2026 21:35:25: 	File upload error: Invalid file type. Please upload a valid image.
+error: Jan-01-2026 21:37:05: 	File upload error: Invalid file type. Please upload a valid image.
+error: Jan-01-2026 21:38:31: 	File upload error: File too large
+error: Jan-01-2026 21:41:36: 	File upload error: File too large
+error: Jan-01-2026 21:47:58: 	Server start
+error: Jan-01-2026 21:54:15: 	Server start
+error: Jan-03-2026 10:20:51: 	Server start
+error: Jan-03-2026 11:05:46: 	Server start
+error: Jan-03-2026 11:06:01: 	Server start
+error: Jan-03-2026 11:06:13: 	Server start
+error: Jan-03-2026 11:12:52: 	Server start
